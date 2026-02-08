@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohitisback • 320K</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+        
+        :root {
+            --neon-cyan: #00f5ff;
+            --neon-purple: #c026d3;
+            --neon-green: #22c55e;
+        }
+        
+        body {
+            font-family: 'Press Start 2P', system-ui;
+        }
+        
+        .pixel-font {
+            font-family: 'Press Start 2P', system-ui;
+        }
+        
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('https://picsum.photos/id/1015/1920/1080');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .neon-text {
+            text-shadow: 
+                0 0 10px var(--neon-cyan),
+                0 0 20px var(--neon-cyan),
+                0 0 40px var(--neon-purple);
+        }
+        
+        .neon-button {
+            position: relative;
+            background: linear-gradient(45deg, #c026d3, #00f5ff);
+            color: white;
+            padding: 20px 60px;
+            font-size: 1.5rem;
+            border: 4px solid #fff;
+            box-shadow: 
+                0 0 20px #00f5ff,
+                0 0 40px #c026d3,
+                inset 0 0 20px rgba(255,255,255,0.5);
+            transition: all 0.3s;
+            overflow: hidden;
+        }
+        
+        .neon-button:hover {
+            transform: scale(1.1) rotate(-2deg);
+            box-shadow: 
+                0 0 40px #00f5ff,
+                0 0 80px #c026d3;
+        }
+        
+        .neon-button::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 40%;
+            height: 200%;
+            background: linear-gradient(
+                120deg,
+                transparent,
+                rgba(255,255,255,0.8),
+                transparent
+            );
+            transform: skewX(-20deg);
+            animation: shine 3s infinite;
+        }
+        
+        @keyframes shine {
+            0% { transform: translateX(-200%) skewX(-20deg); }
+            20% { transform: translateX(300%) skewX(-20deg); }
+            100% { transform: translateX(300%) skewX(-20deg); }
+        }
+        
+        .creeper {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .minecraft-block {
+            background: #22c55e;
+            box-shadow: inset 0 0 0 8px #15803d;
+        }
+    </style>
+</head>
+<body class="bg-[#0a0a0a] text-white overflow-x-hidden">
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full bg-black/80 backdrop-blur-md z-50 border-b border-cyan-500/30">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-green-500 text-black font-bold flex items-center justify-center text-2xl border-4 border-white creeper">☠</div>
+                <span class="pixel-font text-2xl tracking-widest text-cyan-400">ROHITISBACK</span>
+                <span class="text-xs text-green-400 font-bold">320K</span>
+            </div>
+            <div class="flex gap-8 text-sm pixel-font tracking-widest">
+                <a href="#home" class="hover:text-cyan-400 transition">HOME</a>
+                <a href="#about" class="hover:text-cyan-400 transition">ABOUT</a>
+                <a href="https://www.youtube.com/@Rohitisback9" target="_blank" class="hover:text-cyan-400 transition">CHANNEL</a>
+            </div>
+            <a href="https://www.youtube.com/@Rohitisback9" target="_blank"
+               class="px-6 py-2 bg-white text-black pixel-font text-xs tracking-widest border-2 border-white hover:bg-transparent hover:text-white transition">
+                SUBSCRIBE
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center relative">
+        <div class="absolute inset-0 bg-[radial-gradient(circle,#22c55e22_1px,transparent_1px)] bg-[length:30px_30px] opacity-30"></div>
+        
+        <div class="text-center z-10 px-6 max-w-4xl mx-auto">
+            <!-- Creeper icon -->
+            <div class="mx-auto mb-8 w-32 h-32 bg-black border-8 border-green-500 flex items-center justify-center text-8xl creeper">
+                🟩
+            </div>
+            
+            <h1 class="pixel-font text-8xl md:text-[120px] leading-none font-bold tracking-widest neon-text mb-4">
+                ROHIT
+            </h1>
+            
+            <p class="pixel-font text-2xl md:text-4xl text-cyan-400 mb-12 tracking-[4px]">
+                MINECRAFT PIXEL ART<br>BUILDING TUTORIALS<br>FUN CHALLENGES & MORE!
+            </p>
+            
+            <!-- MAIN CTA -->
+            <a href="https://www.youtube.com/@Rohitisback9" target="_blank"
+               class="neon-button inline-block mx-auto text-3xl font-bold tracking-widest uppercase shadow-2xl">
+                JOIN THE FAMILY<br>
+                <span class="text-sm block mt-2 opacity-75">320K+ SUBSCRIBERS</span>
+            </a>
+            
+            <p class="mt-12 text-green-400 text-sm tracking-widest animate-pulse">
+                ↓ SCROLL FOR MORE ↓
+            </p>
+        </div>
+        
+        <!-- Floating blocks -->
+        <div class="absolute bottom-20 left-10 w-12 h-12 minecraft-block rotate-12 opacity-40"></div>
+        <div class="absolute bottom-32 right-20 w-8 h-8 bg-cyan-400 border-4 border-white opacity-30"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 bg-[#111111] border-t-8 border-b-8 border-green-500">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="pixel-font text-5xl text-purple-400 mb-8 tracking-widest">WHO AM I?</h2>
+                    <div class="space-y-6 text-lg leading-relaxed text-gray-300">
+                        <p>नमस्ते दोस्तों! 🙌</p>
+                        <p>मैं Rohit हूँ और ये मेरा YouTube चैनल है — <span class="text-cyan-400 font-bold">Rohitisback.320K</span></p>
+                        <p>यहाँ रोज़ नया Minecraft content मिलता है — Pixel Art, Insane Builds, Funny Challenges, Survival Series और बहुत कुछ!</p>
+                        <p>320K+ की मजबूत family के साथ हम grow कर रहे हैं। तुम भी join करो और साथ में Minecraft का मजा लो!</p>
+                    </div>
+                    
+                    <div class="mt-12 flex gap-6">
+                        <a href="https://www.youtube.com/@Rohitisback9" target="_blank"
+                           class="neon-button px-10 py-6 text-xl">SUBSCRIBE NOW</a>
+                    </div>
+                </div>
+                
+                <!-- Right side visual -->
+                <div class="relative">
+                    <div class="bg-black border-8 border-cyan-400 p-8 relative">
+                        <div class="text-center">
+                            <div class="text-6xl mb-6">🟩 🟦 🟥</div>
+                            <p class="pixel-font text-green-400 text-xl">320K FAMILY</p>
+                            <p class="text-4xl text-white mt-4">BUILD • CREATE • GROW</p>
+                        </div>
+                    </div>
+                    <!-- Neon border glow -->
+                    <div class="absolute -inset-4 border-4 border-purple-500 opacity-30 blur-xl -z-10"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="py-20 bg-gradient-to-b from-transparent via-cyan-950 to-transparent">
+        <div class="text-center">
+            <p class="pixel-font text-3xl text-green-400 mb-6">READY TO BUILD SOMETHING EPIC?</p>
+            <a href="https://www.youtube.com/@Rohitisback9" target="_blank"
+               class="neon-button text-4xl px-16 py-8 inline-flex items-center gap-4">
+                <i class="fab fa-youtube text-5xl"></i>
+                GO TO CHANNEL
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-12 border-t border-green-500">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div>
+                    <div class="flex items-center gap-3">
+                        <span class="text-4xl">☠</span>
+                        <span class="pixel-font text-3xl tracking-widest text-cyan-400">ROHITISBACK</span>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-2">© 2026 • MADE WITH ❤️ &amp; MINECRAFT BLOCKS</p>
+                </div>
+                
+                <div class="flex gap-8 text-3xl">
+                    <a href="https://www.youtube.com/@Rohitisback9" target="_blank" class="text-red-500 hover:scale-125 transition">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="#" class="text-blue-400 hover:scale-125 transition">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-cyan-400 hover:scale-125 transition">
+                        <i class="fab fa-discord"></i>
+                    </a>
+                </div>
+                
+                <div class="text-right text-xs text-gray-500">
+                    MADE FOR THE PIXEL FAMILY<br>
+                    <span class="text-green-400">320K AND GROWING</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind script already loaded via CDN
+        // Simple scroll smooth
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Button shine animation already in CSS
+        console.log('%cRohitisback.320K website loaded 🔥', 'color:#22c55e; font-family:monospace');
+    </script>
+</body>
+</html>
